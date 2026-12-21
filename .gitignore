@@ -1,0 +1,8 @@
+.env
+users.json
+search_history.json
+*.db
+*.sqlite3
+__pycache__/
+venv/
+.venv/
